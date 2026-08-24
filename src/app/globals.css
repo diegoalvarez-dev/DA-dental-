@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.875rem;
+
+  /* Paleta base DA | Dental (heredada del mockup) */
+  --cream: #fbf7f0;
+  --ink-900: #233531;
+  --ink-700: #3f534e;
+  --ink-500: #6b7c77;
+  --ink-300: #a3b0ab;
+  --ink-100: #dce3e0;
+
+  --mint-50: #eaf6f1;
+  --mint-100: #cfebe0;
+  --mint-300: #8fcfb8;
+  --mint-400: #6bbba0;
+  --mint-600: #3e8e72;
+  --mint-800: #215a45;
+
+  --sky-100: #cde7ef;
+  --sky-400: #7bc0d6;
+  --sky-600: #3e86a0;
+
+  --coral-100: #f5d3cb;
+  --coral-400: #e68c77;
+  --coral-600: #b85b45;
+
+  --gold-100: #f3e2bc;
+  --gold-400: #e0b968;
+  --gold-600: #a8802f;
+
+  --background: var(--cream);
+  --foreground: var(--ink-900);
+
+  --card: #ffffff;
+  --card-foreground: var(--ink-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink-900);
+
+  --primary: var(--mint-600);
+  --primary-foreground: #ffffff;
+
+  --secondary: var(--sky-100);
+  --secondary-foreground: var(--sky-600);
+
+  --muted: var(--ink-100);
+  --muted-foreground: var(--ink-500);
+
+  --accent: var(--mint-100);
+  --accent-foreground: var(--mint-800);
+
+  --destructive: var(--coral-600);
+  --destructive-foreground: #ffffff;
+
+  --border: var(--ink-100);
+  --input: var(--ink-100);
+  --ring: var(--mint-400);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-mint-50: var(--mint-50);
+  --color-mint-100: var(--mint-100);
+  --color-mint-300: var(--mint-300);
+  --color-mint-400: var(--mint-400);
+  --color-mint-600: var(--mint-600);
+  --color-mint-800: var(--mint-800);
+  --color-sky-100: var(--sky-100);
+  --color-sky-400: var(--sky-400);
+  --color-sky-600: var(--sky-600);
+  --color-coral-100: var(--coral-100);
+  --color-coral-400: var(--coral-400);
+  --color-coral-600: var(--coral-600);
+  --color-gold-100: var(--gold-100);
+  --color-gold-400: var(--gold-400);
+  --color-gold-600: var(--gold-600);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
